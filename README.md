@@ -11,6 +11,5 @@ As the course progresses, I will add the highlights of my work to this repositor
 ## Skills I am Developing
 Currently, I am working on becoming comfortable with online platforms such as GitHub, narrowing down my academic and career goals, and brainstorming potential future projects.
 ## Contact
-Anyone interested may reach me in the following ways:
 Email: kgothar1@vols.utk.edu
 Phone number: 615-400-3139
